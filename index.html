@@ -5,26 +5,139 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/src/style.css">
-
     <title>Document</title>
 </head>
 
 <body>
-    <div class="swiper mySwiper">
-        <div class="swiper-wrapper">
-            <div class="swiper-slide">Slide 1</div>
-            <div class="swiper-slide">Slide 2</div>
-            <div class="swiper-slide">Slide 3</div>
-            <div class="swiper-slide">Slide 4</div>
-            <div class="swiper-slide">Slide 5</div>
-            <div class="swiper-slide">Slide 6</div>
-            <div class="swiper-slide">Slide 7</div>
-            <div class="swiper-slide">Slide 8</div>
-            <div class="swiper-slide">Slide 9</div>
-        </div>
-        <div class="swiper-button-next"></div>
-        <div class="swiper-button-prev"></div>
-    </div>
+    <main class="page">
+        <header class="header">
+            <div class="brand-small">Our Blooms®</div>
+            <nav class="nav">
+                <a href="#gallery">GALLERY</a>
+                <a href="#about">ABOUT</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <h1 class="logo">Our Blooms<sup>®</sup></h1>
+
+            <div class="hero-card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=80"
+                    alt="Pink flower" />
+            </div>
+        </section>
+
+        <section id="about" class="intro">
+            <div class="eyebrow">WHO WE ARE</div>
+            <h2>
+                We're Our Blooms® and we're here to help you find your floral story.
+            </h2>
+            <a class="btn" href="#">+ ABOUT US</a>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=600&q=80"
+                            alt="Flower">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=600&q=80"
+                            alt="White flower">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://images.unsplash.com/photo-1518709779341-56cf4535e94b?auto=format&fit=crop&w=600&q=80"
+                            alt="Pink roses">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=600&q=80"
+                            alt="Tulips">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://images.unsplash.com/photo-1460039230329-eb070fc6c77c?auto=format&fit=crop&w=600&q=80"
+                            alt="Flower detail">
+                    </div>
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </section>
+
+        <section class="services">
+            <h2>WHAT WE DO</h2>
+            <p>We bring a touch of that simple magic into your world.</p>
+
+            <article class="service">
+                <div class="num">1</div>
+
+                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=400&q=80"
+                    alt="Floral installation" />
+
+                <h3>FLORAL INSTALLATIONS</h3>
+                <p>Living art for homes, businesses, and events.</p>
+            </article>
+
+            <article class="service">
+                <div class="num">2</div>
+
+                <img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=400&q=80"
+                    alt="Native plant arrangement" />
+
+                <h3>NATIVE PLANT ARRANGEMENTS</h3>
+
+                <p>
+                    Whether it's a private retreat or a public space, we craft floral
+                    experiences that bloom beyond expectations.
+                </p>
+            </article>
+
+            <article class="service">
+                <div class="num">3</div>
+
+                <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=400&q=80"
+                    alt="Custom floral concept" />
+
+                <h3>CUSTOM FLORAL CONCEPTS</h3>
+
+                <p>
+                    Your vision, our blooms. We build arrangements that are both personal
+                    and exquisitely simple.
+                </p>
+            </article>
+        </section>
+
+        <section class="wide-image">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1600&q=80"
+                alt="Purple flowers" />
+        </section>
+
+        <section class="split">
+            <div class="eyebrow">WORK WITH US</div>
+
+            <h2>
+                Discover how we can add a touch of natural beauty to your next event.
+            </h2>
+
+            <a class="btn" href="#">+ ABOUT US</a>
+        </section>
+
+        <section id="contact" class="footer-card-wrap">
+            <footer class="footer-card">
+                <img src="https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&w=1600&q=80"
+                    alt="Orange flower" />
+
+                <div class="footer-logo">OB.</div>
+
+                <div class="footer-meta">
+                    <span>Miami, FL</span>
+                    <span>Contact</span>
+                </div>
+            </footer>
+        </section>
+    </main>
     <script type="module" src="/src/app.js"></script>
 </body>
 
