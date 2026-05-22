@@ -2,142 +2,165 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/src/style.css">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>Our Blooms</title>
 </head>
 
-<body>
-    <main class="page">
-        <header class="header">
-            <div class="brand-small">Our Blooms®</div>
-            <nav class="nav">
-                <a href="#gallery">GALLERY</a>
-                <a href="#about">ABOUT</a>
-                <a href="#contact">CONTACT</a>
+<body class="m-0 bg-[#f7f7f4] font-sans text-[#272321]">
+    <main class="mx-auto  overflow-hidden bg-[#f7f7f4]">
+
+        <header class="flex h-12 items-center justify-between border-b border-[#cfcfc9] px-11">
+            <div class="font-serif text-[23px] font-black tracking-[-1px]">
+                Our Blooms®
+            </div>
+
+            <nav class="flex gap-12 text-[11px] font-extrabold tracking-[0.4px]">
+                <a class="text-inherit no-underline" href="#gallery">GALLERY</a>
+                <a class="text-inherit no-underline" href="#about">ABOUT</a>
+                <a class="text-inherit no-underline" href="#contact">CONTACT</a>
             </nav>
         </header>
 
-        <section class="hero">
-            <h1 class="logo">Our Blooms<sup>®</sup></h1>
+        <section class="px-20 py-14">
+            <h1
+                class="mb-9 whitespace-nowrap text-center font-serif font-black leading-[0.82] tracking-[-10px] text-[clamp(70px,14vw,180px)]">
+                Our Blooms<sup class="ml-1 align-top text-[0.28em] tracking-normal">®</sup>
+            </h1>
 
-            <div class="hero-card">
-                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=80"
+            <div class="relative h-[650px] overflow-hidden rounded-[22px] bg-[#c7b5a4]">
+                <img class="h-full w-full object-cover"
+                    src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=80"
                     alt="Pink flower" />
             </div>
         </section>
 
-        <section id="about" class="intro">
-            <div class="eyebrow">WHO WE ARE</div>
-            <h2>
+        <section id="about" class="px-5 pb-28 pt-30 text-center">
+            <div class="mb-6 text-[10px] font-extrabold uppercase">
+                WHO WE ARE
+            </div>
+
+            <h2 class="mx-auto max-w-[680px] text-[40px] leading-[0.95] tracking-[-1.5px]">
                 We're Our Blooms® and we're here to help you find your floral story.
             </h2>
-            <a class="btn" href="#">+ ABOUT US</a>
+
+            <a class="mt-10 inline-block rounded-xs bg-[#ffd000] px-6 py-3 text-[10px] font-black uppercase text-inherit no-underline"
+                href="#">
+                + ABOUT US
+            </a>
         </section>
 
-        <section id="gallery" class="gallery-section">
-            <div class="swiper mySwiper">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=600&q=80"
-                            alt="Flower">
-                    </div>
-                    <div class="swiper-slide">
-                        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=600&q=80"
-                            alt="White flower">
-                    </div>
-                    <div class="swiper-slide">
-                        <img src="https://images.unsplash.com/photo-1518709779341-56cf4535e94b?auto=format&fit=crop&w=600&q=80"
-                            alt="Pink roses">
-                    </div>
-                    <div class="swiper-slide">
-                        <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=600&q=80"
-                            alt="Tulips">
-                    </div>
-                    <div class="swiper-slide">
-                        <img src="https://images.unsplash.com/photo-1460039230329-eb070fc6c77c?auto=format&fit=crop&w=600&q=80"
-                            alt="Flower detail">
-                    </div>
-                </div>
-
-                <div class="swiper-button-next"></div>
-                <div class="swiper-button-prev"></div>
+        <section id="gallery" class="pb-20">
+            <div class="swiper mySwiper w-full overflow-hidden px-14">
+                <div id="gallerySwiperWrapper" class="swiper-wrapper"></div>
+                <div class="swiper-button-next text-[#272321]"></div>
+                <div class="swiper-button-prev text-[#272321]"></div>
             </div>
         </section>
 
-        <section class="services">
-            <h2>WHAT WE DO</h2>
-            <p>We bring a touch of that simple magic into your world.</p>
+        <section class="px-12 pb-30 text-center">
+            <h2 class="mb-12 text-[50px] leading-[0.95] tracking-[-2px]">
+                WHAT WE DO
+            </h2>
 
-            <article class="service">
-                <div class="num">1</div>
+            <p class="mb-12 text-[13px]">
+                We bring a touch of that simple magic into your world.
+            </p>
 
-                <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=400&q=80"
+            <article class="border-t border-[#aaa7a1] py-26">
+                <div class="mb-22 text-[42px] font-black">1</div>
+
+                <img class="mx-auto mb-22 h-[130px] w-[100px] rounded-[18px] object-cover"
+                    src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=400&q=80"
                     alt="Floral installation" />
 
-                <h3>FLORAL INSTALLATIONS</h3>
-                <p>Living art for homes, businesses, and events.</p>
-            </article>
+                <h3 class="mb-8 text-[44px] leading-[0.95] tracking-[-1.5px]">
+                    FLORAL INSTALLATIONS
+                </h3>
 
-            <article class="service">
-                <div class="num">2</div>
-
-                <img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=400&q=80"
-                    alt="Native plant arrangement" />
-
-                <h3>NATIVE PLANT ARRANGEMENTS</h3>
-
-                <p>
-                    Whether it's a private retreat or a public space, we craft floral
-                    experiences that bloom beyond expectations.
+                <p class="mx-auto max-w-[560px] text-[13px] leading-[1.35]">
+                    Living art for homes, businesses, and events.
                 </p>
             </article>
 
-            <article class="service">
-                <div class="num">3</div>
+            <article class="border-t border-[#aaa7a1] py-22">
+                <div class="mb-22 text-[42px] font-black">2</div>
 
-                <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=400&q=80"
+                <img class="mx-auto mb-22 h-[130px] w-[100px] rounded-[18px] object-cover"
+                    src="https://images.unsplash.com/photo-1487070183336-b863922373d4?auto=format&fit=crop&w=400&q=80"
+                    alt="Native plant arrangement" />
+
+                <h3 class="mb-8 text-[44px] leading-[0.95] tracking-[-1.5px]">
+                    NATIVE PLANT ARRANGEMENTS
+                </h3>
+
+                <p class="mx-auto max-w-[560px] text-[13px] leading-[1.35]">
+                    Whether it's a private retreat or a public space, we craft floral experiences that bloom beyond
+                    expectations.
+                </p>
+            </article>
+
+            <article class="border-y border-[#aaa7a1] py-28">
+                <div class="mb-22 text-[42px] font-black">3</div>
+
+                <img class="mx-auto mb-22 h-[130px] w-[100px] rounded-[18px] object-cover"
+                    src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=400&q=80"
                     alt="Custom floral concept" />
 
-                <h3>CUSTOM FLORAL CONCEPTS</h3>
+                <h3 class="mb-8 text-[44px] leading-[0.95] tracking-[-1.5px]">
+                    CUSTOM FLORAL CONCEPTS
+                </h3>
 
-                <p>
-                    Your vision, our blooms. We build arrangements that are both personal
-                    and exquisitely simple.
+                <p class="mx-auto max-w-[560px] text-[13px] leading-[1.35]">
+                    Your vision, our blooms. We build arrangements that are both personal and exquisitely simple.
                 </p>
             </article>
         </section>
 
-        <section class="wide-image">
-            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1600&q=80"
+        <section class="px-11 pb-40">
+            <img class="h-[680px] w-full rounded-[22px] object-cover"
+                src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1600&q=80"
                 alt="Purple flowers" />
         </section>
 
-        <section class="split">
-            <div class="eyebrow">WORK WITH US</div>
+        <section class="px-5 pb-40 text-center">
+            <div class="mb-6 text-[10px] font-extrabold uppercase">
+                WORK WITH US
+            </div>
 
-            <h2>
+            <h2 class="mx-auto max-w-[680px] text-[40px] leading-[0.95] tracking-[-1.5px]">
                 Discover how we can add a touch of natural beauty to your next event.
             </h2>
 
-            <a class="btn" href="#">+ ABOUT US</a>
+            <a class="mt-10 inline-block rounded-[2px] bg-[#ffd000] px-6 py-3 text-[10px] font-black uppercase text-inherit no-underline"
+                href="#">
+                + ABOUT US
+            </a>
         </section>
 
-        <section id="contact" class="footer-card-wrap">
-            <footer class="footer-card">
-                <img src="https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&w=1600&q=80"
+        <section id="contact" class="px-22 pb-11">
+            <footer
+                class="relative flex h-[620px] items-end justify-center overflow-hidden rounded-t-[22px] bg-[#777] p-10 text-white">
+                <img class="absolute inset-0 h-full w-full object-cover"
+                    src="https://images.unsplash.com/photo-1508784411316-02b8cd4d3a3a?auto=format&fit=crop&w=1600&q=80"
                     alt="Orange flower" />
 
-                <div class="footer-logo">OB.</div>
+                <div class="absolute inset-0 z-1 bg-[rgba(70,67,0,0.55)]"></div>
 
-                <div class="footer-meta">
+                <div class="relative z-2 mb-2 font-serif text-[100px] font-black leading-none">
+                    OB.
+                </div>
+
+                <div class="absolute bottom-12 left-9 right-9 z-2 flex justify-between text-sm font-bold">
                     <span>Miami, FL</span>
                     <span>Contact</span>
                 </div>
             </footer>
         </section>
+
     </main>
+
     <script type="module" src="/src/app.js"></script>
 </body>
 
